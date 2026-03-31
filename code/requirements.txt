@@ -1,0 +1,14 @@
+# ASR语音识别程序依赖
+# 安装命令: pip install -r requirements.txt
+
+# 核心依赖：OpenAI Whisper
+openai-whisper>=20240930
+
+# 可选依赖（用于GPU加速）
+# torch>=2.0.0
+# torchaudio>=2.0.0
+
+# 注意：运行前需要先安装 ffmpeg
+# Windows: winget install ffmpeg
+# Mac: brew install ffmpeg
+# Linux: sudo apt install ffmpeg
